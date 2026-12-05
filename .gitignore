@@ -1,0 +1,38 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local system files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Large video assets - temporarily exclude
+public/assets/3d-video.mp4
+public/assets/3dvideo/
+*.mp4
+
+# Product images - temporarily exclude
+public/assets/images/
+public/assets/imges/
